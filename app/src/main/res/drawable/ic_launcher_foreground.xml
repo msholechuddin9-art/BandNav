@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Smartband outline -->
+    <path
+        android:fillColor="#0F172A"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="4"
+        android:pathData="M38,24h32c4.4,0 8,3.6 8,8v44c0,4.4 -3.6,8 -8,8H38c-4.4,0 -8,-3.6 -8,-8V32c0,-4.4 3.6,-8 8,-8z" />
+    <!-- Turn-right navigation arrow -->
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M45,70V50c0,-3.3 2.7,-6 6,-6h9v-7l11,11 -11,11v-7h-7v18h-8z" />
+</vector>

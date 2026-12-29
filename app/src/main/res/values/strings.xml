@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BandNav</string>
+    <string name="notification_listener_label">BandNav – Bridge Navigasi Band 8/9</string>
+    <string name="channel_nav_silent_name">Status Navigasi Aktif</string>
+    <string name="channel_nav_silent_desc">Notifikasi senyap selama navigasi berlangsung di latar belakang</string>
+    <string name="channel_band_alert_name">Arah Belokan (Huawei Band 8/9)</string>
+    <string name="channel_band_alert_desc">Notifikasi bergetar saat mendekati belokan agar diteruskan Huawei Health ke Band 8/9</string>
+    <string name="channel_call_bridge_name">Notifikasi Panggilan (Band 8/9)</string>
+    <string name="channel_call_bridge_desc">Meneruskan info panggilan masuk dari aplikasi pesan ke Band 8/9</string>
+</resources>
